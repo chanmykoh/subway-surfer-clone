@@ -1,3 +1,8 @@
+@font-face{font-family:Chango;font-weight:400;font-display:swap;src:url(/fonts/chango-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-weight:500;font-display:swap;src:url(/fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-weight:700;font-display:swap;src:url(/fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-weight:800;font-display:swap;src:url(/fonts/outfit-latin-800-normal.woff2) format('woff2')}
+
 :root{color-scheme:light;--plum:#43204f;--coral:#ff5f6d;--deep:#c93656;--butter:#ffd95a;--cream:#fff6e6;--mint:#2bb8b0;
 --l:max(16px,env(safe-area-inset-left,0px));--r:max(16px,env(safe-area-inset-right,0px));--t:max(14px,env(safe-area-inset-top,0px));--b:max(22px,env(safe-area-inset-bottom,0px))}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -49,3 +54,10 @@ h1{margin:0;font:400 clamp(46px,min(15vw,13vh),104px)/.92 Chango,"Arial Black",s
 .card .big{width:100%}
 .plain{background:none;min-height:48px;margin-top:16px;padding:0 20px;text-decoration:underline;text-underline-offset:4px}
 @media (max-height:480px){#menu{align-items:flex-start;text-align:left}.panel{padding-top:var(--t)}h1 br{display:none}h1{font-size:44px}.card{width:min(100%,520px);padding:14px 22px 18px}#final{font-size:40px}.pair{margin:6px 0 12px}.big{min-height:54px}.note,.plain{margin-top:8px}}
+
+/* install button: start screen only, tucked under the sound button */
+#install{position:absolute;right:0;top:60px}
+#menu[hidden]~.tr #install{display:none}
+.card ol{margin:10px 0 22px;padding-left:24px;text-align:left}
+.card li{margin-bottom:8px}
+#installhelp{z-index:4}

@@ -6,9 +6,14 @@
 <meta name="description" content="Bikini Otter: a 3D endless runner on a seaside funfair pier. Swipe to dodge, jump and belly-slide, and collect shells from sunset to lantern night.">
 <meta name="theme-color" content="#3f9fe6">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bikini Otter">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Outfit:wght@500;700;800&display=swap">
+<link rel="preload" href="/fonts/chango-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -29,6 +34,7 @@
 </div>
 <div class="tr">
   <button class="ic" id="mute" aria-label="Turn sound off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="#43204f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="#43204f"/><path id="waves" d="M17 9a4 4 0 0 1 0 6M19.5 6.500a8 8 0 0 1 0 11"/><path id="cross" d="m17 9.500 5 5m0-5-5 5" hidden/></svg></button>
+  <button class="ic" id="install" aria-label="Install app" title="Install app" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#43204f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10m-4.500-4 4.500 4.500 4.500-4.500M5 19.500h14"/></svg></button>
   <button class="ic" id="pause" aria-label="Pause" hidden><svg viewBox="0 0 24 24" fill="#43204f"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button>
 </div>
 <div id="banner" role="status"></div>
@@ -39,6 +45,9 @@
 <section class="panel sheet" id="over" hidden><div class="card"><h2 id="overT">Wiped out</h2><div id="final">0</div><p id="bestline"></p><div class="pair"><span><b id="fm">0</b>metres</span><span><b id="fs">0</b>shells</span></div><button class="big" id="again">Run again</button></div></section>
 
 <script src="/vendor/three-0.128.0.min.js"></script>
+<section class="panel sheet" id="installhelp" role="dialog" aria-labelledby="installT" hidden><div class="card"><h2 id="installT">Install the game</h2><ol><li>Open this page in Safari and tap the Share button.</li><li>Choose Add to Home Screen.</li><li>Tap Add.</li></ol><button class="big" id="installdone">Got it</button></div></section>
+
+<script src="/js/pwa.js"></script>
 <script src="/js/game.js"></script>
 </body>
 </html>

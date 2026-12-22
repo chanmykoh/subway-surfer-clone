@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Bikini Otter",
+  "short_name": "Bikini Otter",
+  "description": "A 3D endless runner on a seaside funfair pier. Swipe to dodge, jump and belly-slide, and collect shells from sunset to lantern night.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ff9f9c",
+  "theme_color": "#3f9fe6",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/phone-menu.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Start screen" },
+    { "src": "/screenshots/phone-run.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Running along the pier" },
+    { "src": "/screenshots/desktop-run.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Playing on a computer" }
+  ]
+}

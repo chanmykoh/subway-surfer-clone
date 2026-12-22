@@ -14,6 +14,15 @@ An original 3D endless runner for phones and desktop. Steer an otter in a swim r
 
 The swim ring absorbs one crash. Collect 40 shells to earn a new one.
 
+## Install it as an app
+
+The site is a progressive web app: it installs to the home screen or desktop and plays offline after the first visit.
+
+- **Android, Chrome and Edge:** tap the download button on the start screen, or use the browser's install option.
+- **iPhone and iPad:** tap Share in Safari, then Add to Home Screen.
+
+Installing needs HTTPS, which Vercel provides (`localhost` also works for testing).
+
 ## Run locally
 
 There is no build step or install. Serve the `public` folder:
@@ -35,8 +44,16 @@ public/
   index.html      page and menus
   css/style.css   interface styles
   js/game.js      game, 3D models, sound
+  js/pwa.js       install button, service worker registration
+  sw.js           offline support
+  manifest.webmanifest, icons/, screenshots/   app name, icon and install listing
+  fonts/          Chango and Outfit (SIL Open Font Licence)
   vendor/         three.js r128 (MIT licence)
+design/
+  app-icon.svg    editable app icon
 vercel.json       output folder and headers
 ```
+
+If you add, rename or remove a file the game needs, update the `FILES` list in `public/sw.js` too, or offline play will break.
 
 Useful settings in `public/js/game.js`: `speedAt` (pace), `ZL` (zone length in metres), `RING_COST` (shells per new ring) and `zones` (colours and scenery).
