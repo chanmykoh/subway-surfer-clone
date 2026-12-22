@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bikini Otter</title>
+<meta name="description" content="Bikini Otter: a 3D endless runner on a seaside funfair pier. Swipe to dodge, jump and belly-slide, and collect shells from sunset to lantern night.">
+<meta name="theme-color" content="#3f9fe6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Outfit:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="stage"><canvas id="view" aria-label="Bikini Otter game view"></canvas></div>
+
+<section class="panel" id="menu">
+  <h1>Bikini <br>Otter</h1>
+  <button class="big push" id="play" disabled>Loading…</button>
+  <p class="note" id="how">Swipe to dodge, jump and slide</p>
+</section>
+
+<div id="hud" hidden>
+  <div class="tl">
+    <div id="score">0</div>
+    <div class="row"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 24 3 12a4 4 0 0 1 3-6 4 4 0 0 1 7-2 4 4 0 0 1 7 2 4 4 0 0 1 3 6z" fill="#ffe08a" stroke="#43204f" stroke-width="2"/><path d="M13 22V7M12 21 8 9M14 21l4-12" stroke="#d98a3a" stroke-width="1.6" fill="none"/></svg><span id="shells">0</span></div>
+    <div class="row" id="ringrow"><svg id="ringsvg" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="8" fill="none" stroke="#fff" stroke-width="7"/><circle cx="13" cy="13" r="8" fill="none" stroke="#ff5f9a" stroke-width="7" stroke-dasharray="6.28"/></svg><span id="ringtxt">Ring on</span><div id="ringbar" hidden><i></i></div></div>
+  </div>
+</div>
+<div class="tr">
+  <button class="ic" id="mute" aria-label="Turn sound off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="#43204f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="#43204f"/><path id="waves" d="M17 9a4 4 0 0 1 0 6M19.5 6.500a8 8 0 0 1 0 11"/><path id="cross" d="m17 9.500 5 5m0-5-5 5" hidden/></svg></button>
+  <button class="ic" id="pause" aria-label="Pause" hidden><svg viewBox="0 0 24 24" fill="#43204f"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button>
+</div>
+<div id="banner" role="status"></div>
+<div id="hint" hidden></div>
+<div id="count" hidden></div>
+
+<section class="panel sheet" id="paused" hidden><div class="card"><h2>Paused</h2><p style="margin-bottom:20px">The otter is treading water.</p><button class="big" id="resume">Keep going</button><button class="plain" id="quit">End run</button></div></section>
+<section class="panel sheet" id="over" hidden><div class="card"><h2 id="overT">Wiped out</h2><div id="final">0</div><p id="bestline"></p><div class="pair"><span><b id="fm">0</b>metres</span><span><b id="fs">0</b>shells</span></div><button class="big" id="again">Run again</button></div></section>
+
+<script src="/vendor/three-0.128.0.min.js"></script>
+<script src="/js/game.js"></script>
+</body>
+</html>
